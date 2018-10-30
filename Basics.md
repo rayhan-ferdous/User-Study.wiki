@@ -1,4 +1,4 @@
-# What is a module?
+## What is a module?
 
 A module is actually nothing but a tool that performs a specific task with some inputs and provides outputs.
 
@@ -15,7 +15,7 @@ Another module is Add that takes two distinct numbers as inputs and outputs the 
 222 -> Add -> 333
 ```
 
-# What is a pipeline?
+## What is a pipeline?
 
 A pipeline is a chain of modules where the output data could passed as input in the next module. E.g. A dataflow with the module Double that doubles the input value.
 
@@ -31,11 +31,11 @@ A dataflow with extra input 1000 in the middle of the chain.
               1000 -> Add -> 1333
 ```
 
-# What is a Workflow?
+## What is a Workflow?
 
 A workflow contains one or more linear pipelines to create a Directed Acyclic Graph (DAG) that gives the whole picture of the dataflow management.
 It can be compared to a flowchart in general sense. All the examples above are also simple workflows.
 
-# What is a Workflow Management System?
+## What is a Workflow Management System?
 
 A Workflow Management System is a platform where you can easily use the existing modules to create and run workflows for data analysis.
